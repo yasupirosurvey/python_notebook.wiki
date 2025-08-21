@@ -1,3 +1,4 @@
 [startswith and endswith](https://zenn.dev/hovinci/articles/00474e67d9f3db)<br>
 [json.load and loads, json.dump and dumps](https://note.com/meiburg/n/n4b27f6658fa0)<br>
 [json.load and loads, json.dump and dumps](https://note.nkmk.me/python-json-load-dump/)
+[dictionary]("https://techplay.jp/column/582")
