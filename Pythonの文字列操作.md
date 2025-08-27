@@ -4,14 +4,16 @@
 [dictionary](https://techplay.jp/column/582)<br>
 [Pythonの真偽値 True・False](https://www.tech-teacher.jp/blog/pythonstandard6_comparisonoperator/)<br>
 
-``flag1=False``
-``flag2=True``
+### ### * * `````````flag1=False`````````
+### ### * * `````````flag2=True`````````
 
-``if flag1 and flag2:``
-  ``print("True and True")``
-``elif flag1 and not flag2:``
-  ``print("True and False")``
-``elif not flag1 and flag2:``
-  ``print("False and True")``
-``else:``
-  ``print("False and False")``
+### ### * * `````````if flag1 and flag2:`````````
+### ### * *   `````````print("True and True")`````````
+### ### * * `````````elif flag1 and not flag2:`````````
+### ### * *   `````````print("True and False")`````````
+### ### * * `````````elif not flag1 and flag2:`````````
+### ### * *   `````````print("False and True")`````````
+### ### * * `````````else:`````````
+### ### * *   `````````print("False and False")`````````
+***
+
