@@ -2,8 +2,9 @@
 [json.load and loads, json.dump and dumps](https://note.com/meiburg/n/n4b27f6658fa0)<br>
 [json.load and loads, json.dump and dumps](https://note.nkmk.me/python-json-load-dump/)<br>
 [dictionary](https://techplay.jp/column/582)<br>
+[if elif else](https://ai-inter1.com/python-if/)<br>
 [Pythonの真偽値 True・False](https://www.tech-teacher.jp/blog/pythonstandard6_comparisonoperator/)<br>
-(https://ai-inter1.com/python-if/)
+
 
 ```
 flag1=False
