@@ -49,4 +49,14 @@ Falseとなる要素は要素は無視される。
 
 ```
 [Pythonのnext()関数](https://qiita.com/yoshiringorilla/items/0ab888856d4e5372583b)
+```
+リスト、タプル、ディクショナリ形式の複数の要素を持ったデータ型といった「イテレータ」の要素を順番に取り出すことができます。
+
+target_name = "Apple"
+apple_info = next((item for item in data["other_parameter"] if item["name"] == target_name), None)
+print(apple_info)
+
+next() は最初に見つかった1件を返す。
+該当するものがなければ None を返すので安全。
+```
 
