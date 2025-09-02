@@ -33,4 +33,6 @@ elif flag3 or flag4:
 else:
   print("False and False")
 ```
+<br>
+[ifで条件分岐したリスト内包表記](https://ushitora.net/archives/3341)
 
