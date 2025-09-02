@@ -48,4 +48,5 @@ Falseとなる要素は要素は無視される。
 ※条件に一致した要素そのものをリスト(item)に追加
 
 ```
+[Pythonのnext()関数](https://qiita.com/yoshiringorilla/items/0ab888856d4e5372583b)
 
