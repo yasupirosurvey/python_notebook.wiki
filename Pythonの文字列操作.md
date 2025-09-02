@@ -33,5 +33,11 @@ elif flag3 or flag4:
 else:
   print("False and False")
 ```
-[ifで条件分岐したリスト内包表記](https://ushitora.net/archives/3341)
+[ifで条件分岐したリスト内包表記](https://ushitora.net/archives/3341)<br>
+```
+[式 for 任意の変数名 in イテラブルオブジェクト if 条件式]
+
+
+
+```
 
