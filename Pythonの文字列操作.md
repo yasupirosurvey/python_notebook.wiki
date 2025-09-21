@@ -59,4 +59,4 @@ print(apple_info)
 next() は最初に見つかった1件を返す。
 該当するものがなければ None を返すので安全。
 ```
-
+[if __name__ == "__main__":](https://www.python.digibeatrix.com/faq-tips/python-if-name-main-structure-guide/)
