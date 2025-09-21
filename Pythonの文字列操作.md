@@ -60,3 +60,4 @@ next() は最初に見つかった1件を返す。
 該当するものがなければ None を返すので安全。
 ```
 [if __name__ == "__main__":](https://www.python.digibeatrix.com/faq-tips/python-if-name-main-structure-guide/)<br>
+「ライブラリとしても、スクリプトとしても使える設計」にするためのお約束です。これを付けておくと、他コードから安心して import でき、必要な時だけ実行入口として動かせます。
