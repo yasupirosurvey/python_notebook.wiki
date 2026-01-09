@@ -62,6 +62,6 @@ next() は最初に見つかった1件を返す。
 [if __name__ == "__main__":](https://www.python.digibeatrix.com/faq-tips/python-if-name-main-structure-guide/)<br>
 「ライブラリとしても、スクリプトとしても使える設計」にするためのお約束です。これを付けておくと、他コードから安心して import でき、必要な時だけ実行入口として動かせます。
 
-[VScode インデントの追加、削減の「Ctrl + ]」、「Ctrl + [」は複数行選択時にも有効なショートカットキー]<br>
+[VScode インデントの追加、削減の「Ctrl + ]」、「Ctrl + [」は複数行選択時にも有効なショートカットキー](https://1-notes.com/visual-studio-code-shortcut-key-add-or-reduce-indentation/)<br>
 ・インデントを深くする: 複数行を選択し、Tab キーを押す。
 ・インデントを浅くする: 複数行を選択し、Shift + Tab キーを押す。 
