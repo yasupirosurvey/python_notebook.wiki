@@ -65,3 +65,10 @@ next() は最初に見つかった1件を返す。
 [VScode インデントの追加、削減の「Ctrl + ]」、「Ctrl + [」は複数行選択時にも有効なショートカットキー](https://1-notes.com/visual-studio-code-shortcut-key-add-or-reduce-indentation/)<br>
 ・インデントを深くする: 複数行を選択し、Tab キーを押す。
 ・インデントを浅くする: 複数行を選択し、Shift + Tab キーを押す。 
+
+
+`import re`
+
+`for router in skbs_server_routers:`
+    `router_tmp = re.sub(r'(?<!-)(\d+)$', r'-\1', router)`
+    `index = router_tmp.split('-')[-1]`
